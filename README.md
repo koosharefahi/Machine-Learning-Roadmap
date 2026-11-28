@@ -18,7 +18,10 @@ A structured, hands-on repository covering foundational data analysis, tradition
 - **Project 13:** Breast Cancer Classification (SVM)
 - **Project 14:** Model Selection with Cross Validation
 - **Project 15:** Hyperparameter Optimization
-
+- **Project 16:** House Price Prediction
+- **Project 17:** Polynomial Regression
+- **Project 18:** Regression Model Comparison
+- **Project 16,17 and 18 are saved as one project in the Project 16 folder:**
 
 
 ---
