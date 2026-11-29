@@ -22,6 +22,7 @@ A structured, hands-on repository covering foundational data analysis, tradition
 - **Project 17:** Polynomial Regression
 - **Project 18:** Regression Model Comparison
 - **Project 16,17 and 18 are saved as one project in the folder of Project 16**
+- **Project 19:** Customer Segmentation (KNN)
 
 
 ---
